@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <title>America's Ass – $ASS</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+
+<body>
+  <canvas id="matrix"></canvas>
+
+  <div class="overlay">
+
+    <header>
+      <h1 class="matrix-title">
+        <span class="title-blue">America's</span>
+        <span class="title-white">Ass</span>
+        <span class="title-red-animated">($ASS)</span>
+      </h1>
+
+
+      <div class="lang-switch">
+        <button onclick="setLang('fr')">FR</button>
+        <button onclick="setLang('en')">EN</button>
+      </div>
+
+      <nav>
+        <a href="index.html" data-fr="Accueil" data-en="Home">Accueil</a>
+        <a href="leaderboard.html" data-fr="Classements" data-en="Leaderboards">Classements</a>
+        <a href="challenges.html" data-fr="Challenges" data-en="Challenges">Challenges</a>
+        <a href="https://pump.fun" target="_blank">Pump.fun</a>
+        <a href="https://www.tiktok.com/@americaass27" target="_blank">TikTok</a>
+      </nav>
+    </header>
+
+    <main>
+      <section class="hero">
+        <div class="hero-text">
+          <h2
+            data-fr="Le mèmecoin qui célèbre America's Ass"
+            data-en="The memecoin that celebrates America's Ass"
+          >
+            Le mèmecoin qui célèbre America's Ass
+          </h2>
+
+          <p
+            data-fr="Poste ton challenge: Montre-nous tes jolis ASS en drapeau des États Unis d'Amérique. Récolte des likes et gagne des $ASS."
+            data-en="Post your challenge: Show us your beautiful ASS on the flag of the United States of America. Collect likes and earn $ASS."
+          >
+            Poste ton challenge: Montre-nous tes jolis ASS en drapeau des États Unis d'Amérique. Récolte des likes et gagne des $ASS.
+          </p>
+        </div>
+
+        <div class="hero-video">
+          <video
+            src="http://127.0.0.1:8000/uploads/america_ass_intro.mp4"
+            controls autoplay muted loop
+          ></video>
+        </div>
+      </section>
+
+      <section class="wallet-gate">
+        <h3 data-fr="Rejoins le chat $ASS" data-en="Join the $ASS chat">
+          Rejoins le chat $ASS
+        </h3>
+
+        <!-- TEXTE QUI NE SE TRADUISAIT PAS — FIX -->
+        <h1 id="wallet-status"
+           data-fr="Connecte ton wallet pour accéder au chat (holders $ASS uniquement)."
+           data-en="Connect your wallet to access the chat ($ASS holders only).">
+           Connecte ton wallet pour accéder au chat (holders $ASS uniquement).
+    </h1>
+
+        <button id="connect-phantom"
+          data-fr="Connecter Phantom"
+          data-en="Connect Phantom"
+        >
+          Connecter Phantom
+        </button>
+
+        <div class="manual-wallet">
+          <input id="wallet-input" type="text"
+            data-fr="Adresse Solana (manuelle)"
+            data-en="Solana address (manual)"
+            placeholder="Adresse Solana (manuelle)"
+          />
+          <button id="wallet-save"
+            data-fr="Valider"
+            data-en="Confirm"
+          >
+            Valider
+          </button>
+        </div>
+
+        <p class="security-note"
+           data-fr="Nous utilisons ton adresse publique pour : le chat, le XP, les classements et les futures récompenses $ASS."
+           data-en="We use your public address for: chat, XP, leaderboards and future $ASS rewards."
+        >
+          Nous utilisons ton adresse publique pour : le chat, le XP, les classements et les futures récompenses $ASS.
+        </p>
+      </section>
+
+      <section class="live-chat" id="chat-section" style="display:none;">
+        <h3 data-fr="Chat en direct" data-en="Live Chat">Chat en direct</h3>
+        <p id="user-count" class="user-count">0 connectés</p>
+
+        <div id="chat-window"></div>
+
+        <div class="reactions">
+          <button class="reaction-btn" data-emoji="🔥">🔥</button>
+          <button class="reaction-btn" data-emoji="😂">😂</button>
+          <button class="reaction-btn" data-emoji="😍">😍</button>
+        </div>
+
+        <div class="chat-input">
+          <input id="chat-message" type="text"
+            data-fr="Tape ton message..."
+            data-en="Type your message..."
+            placeholder="Tape ton message..."
+          />
+
+          <button id="send-btn"
+            data-fr="Envoyer"
+            data-en="Send"
+          >
+            Envoyer
+          </button>
+        </div>
+      </section>
+
+      <section class="ranking">
+        <h3 data-fr="Classement des meilleurs ASS" data-en="Top ASS Ranking">
+          Classement des meilleurs ASS
+        </h3>
+        <div id="ranking-list"></div>
+      </section>
+
+      <section class="ranking">
+        <h3 data-fr="Top Chatters" data-en="Top Chatters">
+          Top Chatters
+        </h3>
+        <div id="top-chatters-list"></div>
+      </section>
+
+    </main>
+  </div>
+
+  <script src="js/matrix.js"></script>
+  <script src="js/lang.js"></script>
+  <script src="js/auth.js"></script>
+  <script src="js/chat.js"></script>
+  <script src="js/ranking.js"></script>
+  <script src="js/likes.js"></script>
+</body>
+</html>

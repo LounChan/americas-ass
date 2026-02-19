@@ -1,0 +1,44 @@
+# --- ENVIRONNEMENTS PYTHON ---
+venv/
+env/
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# --- CONFIG LOCALES ---
+*.env
+.env.*
+*.sqlite3
+
+# --- LOGS ---
+*.log
+logs/
+*.out
+
+# --- CACHE ---
+.cache/
+*.egg-info/
+dist/
+build/
+
+# --- IDE / ÉDITEURS ---
+.vscode/
+.idea/
+*.swp
+
+# --- SYSTEME ---
+.DS_Store
+Thumbs.db
+
+# --- NODE / FRONTEND (si jamais tu ajoutes un build plus tard) ---
+node_modules/
+npm-debug.log
+yarn-error.log
+
+# --- NETLIFY ---
+.netlify/
+
+# --- RENDER ---
+render.yaml.local

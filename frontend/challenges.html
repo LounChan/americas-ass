@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <title data-fr="Challenges – America's Ass" data-en="Challenges – America's Ass">
+    Challenges – America's Ass
+  </title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+
+<body>
+  <canvas id="matrix"></canvas>
+
+  <div class="overlay">
+
+    <header>
+      <h1 class="matrix-title">
+        <span class="title-blue" data-fr="Challenges" data-en="Challenges">Challenges</span>
+        <span class="title-white" data-fr="Ass" data-en="Ass">Ass</span>
+        <span class="title-red-animated" data-fr="$ASS" data-en="$ASS">$ASS</span>
+      </h1>
+
+      <div class="lang-switch">
+        <button onclick="setLang('fr')">FR</button>
+        <button onclick="setLang('en')">EN</button>
+      </div>
+
+      <nav>
+        <a href="index.html" data-fr="Accueil" data-en="Home">Accueil</a>
+        <a href="leaderboard.html" data-fr="Classements" data-en="Leaderboards">Classements</a>
+        <a href="challenges.html" data-fr="Challenges" data-en="Challenges">Challenges</a>
+      </nav>
+    </header>
+
+    <main class="challenges-page">
+
+      <section class="upload-section">
+        <h2 data-fr="Uploader un nouveau challenge" data-en="Upload a new challenge">
+          Uploader un nouveau challenge
+        </h2>
+
+        <div class="upload-box">
+
+          <input type="text" id="video-title"
+            data-fr="Titre de la vidéo"
+            data-en="Video title"
+            placeholder="Titre de la vidéo"
+          />
+
+          <textarea id="video-description"
+            data-fr="Description"
+            data-en="Description"
+            placeholder="Description"
+          ></textarea>
+
+          <input type="file" id="video-file" accept="video/*" />
+
+          <input type="text" id="video-tiktok"
+            data-fr="Lien TikTok (optionnel)"
+            data-en="TikTok link (optional)"
+            placeholder="Lien TikTok (optionnel)"
+          />
+
+          <button id="upload-btn"
+            data-fr="Uploader"
+            data-en="Upload"
+          >
+            Uploader
+          </button>
+        </div>
+
+        <p class="upload-note"
+           data-fr="Les vidéos uploadées apparaîtront ci-dessous. Les likes donnent du XP au créateur et influencent le classement Top $ASS."
+           data-en="Uploaded videos will appear below. Likes give XP to the creator and influence the Top $ASS ranking."
+        >
+          Les vidéos uploadées apparaîtront ci-dessous. Les likes donnent du XP au créateur et influencent le classement Top $ASS.
+        </p>
+      </section>
+
+      <section class="video-list-section">
+        <h2 data-fr="Challenges de la communauté" data-en="Community challenges">
+          Challenges de la communauté
+        </h2>
+        <div id="video-list"></div>
+      </section>
+
+    </main>
+  </div>
+
+  <script src="js/matrix.js"></script>
+  <script src="js/lang.js"></script>
+  <script src="js/auth.js"></script>
+  <script src="js/likes.js"></script>
+  <script src="js/challenges.js"></script>
+
+</body>
+</html>

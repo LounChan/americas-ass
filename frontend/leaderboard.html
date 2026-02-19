@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <title data-fr="Classements – America's Ass" data-en="Leaderboards – America's Ass">
+    Classements – America's Ass
+  </title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+
+<body>
+  <canvas id="matrix"></canvas>
+
+  <div class="overlay">
+    <header>
+      <h1>
+        <span data-fr="Classements" data-en="Leaderboards">Classements</span>
+        <span>$ASS</span>
+      </h1>
+
+      <div class="lang-switch">
+        <button onclick="setLang('fr')">FR</button>
+        <button onclick="setLang('en')">EN</button>
+      </div>
+
+      <nav>
+        <a href="index.html" data-fr="Accueil" data-en="Home">Accueil</a>
+        <a href="leaderboard.html" data-fr="Classements" data-en="Leaderboards">Classements</a>
+        <a href="challenges.html" data-fr="Challenges" data-en="Challenges">Challenges</a>
+      </nav>
+    </header>
+
+    <main class="leaderboard-page">
+
+      <section>
+        <h2 data-fr="Leaderboard Global" data-en="Global Leaderboard">
+          Leaderboard Global
+        </h2>
+        <div id="leaderboard-global"></div>
+      </section>
+
+      <section>
+        <h2 data-fr="Top ASS (Likes)" data-en="Top ASS (Likes)">
+          Top ASS (Likes)
+        </h2>
+        <div id="leaderboard-likes"></div>
+      </section>
+
+      <section>
+        <h2 data-fr="Top Chatters" data-en="Top Chatters">
+          Top Chatters
+        </h2>
+        <div id="leaderboard-chatters"></div>
+      </section>
+
+      <section>
+        <h2 data-fr="Top Levels" data-en="Top Levels">
+          Top Levels
+        </h2>
+        <div id="leaderboard-levels"></div>
+      </section>
+
+    </main>
+  </div>
+
+  <script src="js/matrix.js"></script>
+  <script src="js/lang.js"></script>
+  <script src="js/leaderboard.js"></script>
+</body>
+</html>
